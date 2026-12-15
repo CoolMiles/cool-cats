@@ -1,2 +1,0 @@
-# cool-cats
-cool cats.
